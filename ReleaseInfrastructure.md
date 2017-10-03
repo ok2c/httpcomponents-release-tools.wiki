@@ -3,7 +3,7 @@ Release infrastructure preparation
 
 1. Clone this repository to a local directory.
 
-`$ git clone https://github.com/ok2c/httpcomponents-release-tools.wiki.git`
+`$ git clone https://github.com/ok2c/httpcomponents-release-tools.git`
 
 2. Clone HttpComponents website project source repository to a local directory.
 
