@@ -11,7 +11,7 @@ Release steps
 1. [Project source preparation and verification](ReleasePreparation)
 1. [Release candidate generation](ReleaseCandidate)
 1. [Release vote](ReleaseVote)
-1. [Release candidate promotion](ReleasePromotion)
+1. [Release candidate promotion and deployment](ReleaseDeployment)
 1. [Project website update](WebsiteUpdate)
 1. [Release announcement](ReleaseAnnouncement)
 1. [Post-release tasks](PostRelease)
