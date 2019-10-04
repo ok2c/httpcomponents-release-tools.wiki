@@ -16,7 +16,7 @@ Promote release candidate to an official release
 
 1. Push the release tag to the remote project repository (assumed to be origin) and make sure the operation is successful and there are no rejections.
 
-    `httpcore$ git push origin --tags`
+    `httpcore$ git push origin rel/v4.4.7`
 
 1. Delete the release branch from the remote project repository (assumed to be `origin`) and make sure the operation is successful.
 

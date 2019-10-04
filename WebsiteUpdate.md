@@ -8,7 +8,7 @@ Current release content generation
 
 1. Checkout the release tag
 
-    `httpcore$ git checkout 4.4.7`
+    `httpcore$ git checkout rel/v4.4.7`
     
 1. Run Maven `site` command to generate release specific website content.
 
