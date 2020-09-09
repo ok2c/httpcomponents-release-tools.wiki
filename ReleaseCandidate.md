@@ -82,7 +82,9 @@ Release artifact generation
     ```
 1. Deploy release artifacts to the staging repository of ASF Nexus repository manager. The `release` profile parameter will cause release artifacts to be signed prior to deployment to the Nexus repository manager. The artifacts will be held in the staging repository until they are promoted or deleted.   
 
-    `httpcore$ mvn deploy -Prelease`
+    `httpcore$ mvn deploy -Papache-release`
+
+Please note `apache-release` profile is used by projects that inherit settings from `org.apache:apache` version 23 or newer. Older projects use `release` profile.
 
 1. This command assumes presence of a functional gpg setup and of a gpg agent on the local system. If a gpg agent is not present please provide a pass-phrase at the command line. 
 
