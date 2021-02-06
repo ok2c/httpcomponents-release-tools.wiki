@@ -6,7 +6,7 @@ Promote release candidate to an official release
 
 1. Run `promoteRC` release task and review the official release tag. 
 
-    `release-tools$ ./gradlew -b release.gradle -q promoteRC`
+    `release-tools$ ./gradlew promoteRC`
     ```
     Creating tag for HttpCore 4.4.7 release
     4.4.7 tag created
@@ -14,11 +14,13 @@ Promote release candidate to an official release
 
 1. Change to the local project directory.
 
-1. Push the release tag to the remote project repository (assumed to be origin) and make sure the operation is successful and there are no rejections.
+1. Push the release tag to the remote project repository (assumed to be origin) and make sure the operation is 
+   successful and there are no rejections.
 
     `httpcore$ git push origin rel/v4.4.7`
 
-1. Delete the release branch from the remote project repository (assumed to be `origin`) and make sure the operation is successful.
+1. Delete the release branch from the remote project repository (assumed to be `origin`) and make sure the operation 
+   is successful.
 
     `git push origin --delete release-4.4.7`
     ```
@@ -29,24 +31,28 @@ Promote release candidate to an official release
 Promote release artifacts
 -------------------------
 
-1. Login to the [ASF Nexus repository manager](https://repository.apache.org/index.html#welcome) (https://repository.apache.org/)
+1. Login to the [ASF Nexus repository manager](https://repository.apache.org/index.html) (https://repository.apache.org/)
 
+    * Log in with your ASF username
     * Select 'Staging Repositories'
-    * Release the upload directory and put the full release name including the release version such as `HttpCore 4.4.7 GA` as a description. This will cause the artifacts to be moved to the official ASF release repository and eventually to get copied over to the Central Maven repo.
+    * Release the upload directory and put the full release name including the release version such as 
+      `HttpCore 4.4.7 GA` as a description. This will cause the artifacts to be moved to the official ASF release 
+      repository and eventually to get copied over to the Central Maven repo.
 
 Promote release dist packages 
 -----------------------------
 
-1. Run `promoteDist` release task to commit dist files to the release location. Make sure to run the command with `--no-deamon` option to enter SVN password from the console.
+1. Run `promoteDist` release task to commit dist files to the release location. 
 
-    `release-tools$ ./gradlew -b release.gradle -q --no-daemon promoteDist`
+    `release-tools$ ./gradlew promoteDist`
     ```
     Promoting HttpCore 4.4.7 dist
     Committed as r21584
     ```
-1. Alternatively if some customization of the process is required use `svnmucc` release task to generate an input file for `svnmucc` utility.
+1. Alternatively if some customization of the process is required use `svnmucc` release task to generate an input file 
+   for `svnmucc` utility.
 
-    `release-tools$ ./gradlew -b release.gradle -q svnmucc`
+    `release-tools$ ./gradlew svnmucc`
     ```
     ----------------8<-------------[ cut here ]------------------
     rm
@@ -173,14 +179,15 @@ Upgrade project to the next development version
 
 1. Run `nextSnapshot` release task and review the commit. 
 
-    `release-tools$ ./gradlew -b release.gradle -q nextSnapshot`
+    `release-tools$ ./gradlew nextSnapshot`
     ```
     Upgrading HttpCore from 4.4.7 to 4.4.8-SNAPSHOT
     Committing changes for snapshot HttpCore 4.4.8-SNAPSHOT
     ```
 1. Change to the local project directory.
 
-1. Push the commit to the remote project repository (assumed to be origin) and make sure the operation is successful and there are no rejections.
+1. Push the commit to the remote project repository (assumed to be origin) and make sure the operation is successful 
+   and there are no rejections.
 
     `httpcore$ git push origin`
 

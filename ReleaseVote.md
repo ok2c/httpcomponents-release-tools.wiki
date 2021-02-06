@@ -6,7 +6,7 @@ Release vote preparation
 
 1. Run `prepareVote` release task. It will generate output like below.
 
-    `release-tools$ ./gradlew -b release.gradle -q prepareVote`
+    `release-tools$ ./gradlew prepareVote`
     ```
     ----------------8<-------------[ cut here ]------------------
     [VOTE] Release HttpCore 4.4.7 based on RC1
@@ -53,25 +53,26 @@ Release vote preparation
 Release vote outcome
 -------------------
 
-Tally votes after the voting deadline elapsed (usually 72 hours, but may be extended if not
-enough votes have been cast)
+Tally votes after the voting deadline elapsed (usually 72 hours, but may be extended if not enough votes have been cast)
 
 ### Vote fails
 
 1. Change to the local project directory.
 
-1. Delete the release branch from the remote project repository (assumed to be `origin`) and make sure the operation is successful.
+1. Delete the release branch from the remote project repository (assumed to be `origin`) and make sure the operation 
+   is successful.
 
     `git push origin --delete release-4.4.7`
     ```
     To https://gitbox.apache.org/repos/asf/httpcomponents-core.git
      - [deleted]             release-4.4.7
     ```
-1. Login to the [ASF Nexus repository manager](https://repository.apache.org/index.html#welcome) (https://repository.apache.org/) and drop the release artifacts from the staging repository.
+1. Login to the [ASF Nexus repository manager](https://repository.apache.org/) (https://repository.apache.org/) 
+   and drop the release artifacts from the staging repository.
 
-1. Run `deleteDist` release task to drop staged RC dist.
+1. Run `deleteRCDist` release task to drop staged RC dist.
 
-    `release-tools$ ./gradlew -q -b release.gradle deleteDist`
+    `release-tools$ ./gradlew deleteRCDist`
     ```
     Deleted https://dist.apache.org/repos/dist/dev/httpcomponents/httpcore-4.4.7-RC1
     ```

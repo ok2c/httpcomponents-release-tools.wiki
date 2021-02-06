@@ -1,9 +1,11 @@
 Apache HttpComponents Release Process
 =====================================
 
-HttpComponents Release Tools is a set of Gradle scripts intended to facilitate the ASF release process of Apache HttpComponents projects such as `HttpCore` and `HttpClient` and to make it less error-prone.
+HttpComponents Release Tools is a set of Gradle scripts intended to facilitate the ASF release process of Apache 
+HttpComponents projects such as `HttpCore` and `HttpClient` and to make it less error-prone.
 
-Note: HttpCore 4.4.7 release has been used to document the release process and to demonstrate the application of HttpComponents Release Tools.
+Note: HttpCore 4.4.7 release has been used to document the release process and to demonstrate the application of 
+HttpComponents Release Tools.
 
 Release steps
 ---------------
