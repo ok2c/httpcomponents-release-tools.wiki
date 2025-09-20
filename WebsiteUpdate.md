@@ -12,7 +12,7 @@
    ```
 1. Generate release reports.
 
-   `httpcore$ mvn clean site`
+   `httpcore$ mvn clean package site`
 
 1. Switch back to the release tools directory.
 
