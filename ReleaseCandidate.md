@@ -125,10 +125,6 @@ or newer. Older projects should use the `release` profile.
 Release binary and source dist generation
 -----------------------------------------
 
-1. Generate javadocs for the entire project.  
-
-   `httpcore$ mvn javadoc:aggregate`
-
 1. Switch back to the release tools directory.
 
 1. Run `assemble` dist task to generate dist files. 
