@@ -170,7 +170,7 @@ Upgrade project to the next development version
 
 1. Switch back to the development branch.
 
-   `httpcore$ git git checkout 4.4.x`
+   `httpcore$ git checkout 4.4.x`
    ```
    Switched to branch '4.4.x'
    ```
