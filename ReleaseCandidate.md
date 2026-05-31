@@ -20,6 +20,8 @@ Preparation
     To https://gitbox.apache.org/repos/asf/httpcomponents-core.git
      * [new branch]          release-4.4.7 -> release-4.4.7
     ```
+1. Prepare the release notes as described [here](ReleaseNotesPreparation)
+
 1. Switch back to the release tools directory.
 
 1. Update `HC_RELEASE_DIR` in the of `gradle.properties` to reference the local Git clone of the component being 
