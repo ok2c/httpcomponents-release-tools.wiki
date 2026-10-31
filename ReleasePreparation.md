@@ -18,7 +18,10 @@ Project source verification and preparation
 1. Install the latest snapshot to the local Maven repo to ensure the project compiles, passes style-checks,
    Apache RAT check, API compatibility check (Clirr or JCmdAPI) and all test cases pass.
 
-    `httpcore$ mvn clean verify` 
+    `httpcore$ mvn clean verify -Ppre-release-tests` 
+   
+   IMPORTANT: please make sure to active `pre-release-tests` to include timing sensitive tests (timeout, stale 
+   connection check, request cancellation tests) that tend to fail intermittently in CI environments. 
 
 1. Correct any issues reported before proceeding.
 
